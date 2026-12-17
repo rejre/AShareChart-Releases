@@ -1,0 +1,18 @@
+name: 报错 / 数据问题
+description: 闪退、卡死、数据不对、界面异常
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: 软件版本, placeholder: "如 Android v0.6.28"}
+    validations: {required: true}
+  - type: input
+    id: device
+    attributes: {label: 设备与系统, placeholder: "如 Pixel 10 Pro / Android 16"}
+  - type: textarea
+    id: what
+    attributes: {label: 发生了什么, description: "附截图最快；数据问题请写股票代码、周期、时间"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: 怎么复现, placeholder: "1. 打开… 2. 点击… 3. 出现…"}
