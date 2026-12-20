@@ -1,6 +1,6 @@
-# AShareChart · A股看盘软件（macOS / Android）
+# ChartGo · A股看盘软件（macOS / Android）
 
-**干净、快速、只为看清行情而做的 A 股图表软件。** 自选、K 线、五档盘口、画线、指标、选股，一屏看清；不下单、不荐股、不收集你的交易账户。
+**原 AShareChart，现改名 ChartGo。干净、快速、只为看清行情而做的 A 股图表软件。** 自选、K 线、五档盘口、画线、指标、选股，一屏看清；不下单、不荐股、不收集你的交易账户。
 
 [![下载 Android 版](https://img.shields.io/badge/Android-下载%20APK-2ea44f?style=for-the-badge)](https://github.com/rejre/AShareChart-Releases/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/rejre/AShareChart-Releases?style=for-the-badge)](https://github.com/rejre/AShareChart-Releases/stargazers)
