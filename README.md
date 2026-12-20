@@ -18,7 +18,7 @@
 | 平台 | 获取方式 |
 |---|---|
 | Android | [Releases 页面下载最新 APK](https://github.com/rejre/AShareChart-Releases/releases/latest)，覆盖安装保留数据 |
-- macOS 版（Apple Silicon）：[下载 dmg](https://github.com/rejre/AShareChart-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)（约 127 MB，SHA-256 `66474e23279876ac13b076ecb130d3d5b53f24f33c97805aed9b213c75a0692a`；未公证，首次打开右键点应用 → 打开 → 再点打开）
+- macOS 版（Apple Silicon）：[下载 dmg](https://github.com/rejre/AShareChart-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)（约 125 MB，SHA-256 `49387846bc0872e8a9ba923f8843752d78ae127029b09f60525332046a6a8ab3`；未公证，首次打开右键点应用 → 打开 → 再点打开）
 
 > Android 首次安装需允许「安装未知应用」。本软件不在 Google Play 上架，只从本仓库发布，请认准 `github.com/rejre/AShareChart-Releases`，不要下载来路不明的副本。
 
