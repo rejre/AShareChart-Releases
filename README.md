@@ -2,8 +2,17 @@
 
 **原 AShareChart，现改名 KlineGo。干净、快速、只为看清行情而做的 A 股图表软件。** 自选、K 线、五档盘口、画线、指标、选股，一屏看清；不下单、不荐股、不收集你的交易账户。
 
-[![下载 Android 版](https://img.shields.io/badge/Android-下载%20APK-2ea44f?style=for-the-badge)](https://github.com/rejre/AShareChart-Releases/releases/latest)
-[![GitHub stars](https://img.shields.io/github/stars/rejre/AShareChart-Releases?style=for-the-badge)](https://github.com/rejre/AShareChart-Releases/stargazers)
+## ⬇️ 下载（按你的设备选）
+
+| 📱 Android 手机版 | 🍎 Mac 电脑版 |
+|---|---|
+| [**下载 Android APK**](https://github.com/rejre/KlineGo-Releases/releases/latest) | [**下载 Mac DMG**](https://github.com/rejre/KlineGo-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg) |
+| 点开后下载 Assets 里的 `.apk` | Apple Silicon（arm64），约 125 MB |
+| 覆盖安装保留数据 | [Mac 版发布页](https://github.com/rejre/KlineGo-Releases/releases/tag/mac-v1.0.0) |
+
+> Releases 列表里标题带 **Android** 的是手机版，带 **Mac** 的是电脑版，不要下错。安卓更新频繁，Mac 版不在列表最上方时，点上方 Mac 按钮直达。
+
+[![GitHub stars](https://img.shields.io/github/stars/rejre/KlineGo-Releases?style=for-the-badge)](https://github.com/rejre/KlineGo-Releases/stargazers)
 
 ## 为什么用它
 
@@ -13,22 +22,34 @@
 - **工具全**：多周期与自定义周期、22 种绘图工具、MACD / RSI / BOLL 等指标、两段式全市场选股、仓位计算器（只算不下单）。
 - **诚实标注**：未经验的指标默认关闭并明示；数据延时、覆盖不足都会写在界面上，不拿假数字糊弄人。
 
-## 下载
+## 下载说明
 
-| 平台 | 获取方式 |
-|---|---|
-| Android | [Releases 页面下载最新 APK](https://github.com/rejre/AShareChart-Releases/releases/latest)，覆盖安装保留数据 |
-- macOS 版（Apple Silicon）：[下载 dmg](https://github.com/rejre/AShareChart-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)（约 125 MB，SHA-256 `49387846bc0872e8a9ba923f8843752d78ae127029b09f60525332046a6a8ab3`；未公证，首次打开右键点应用 → 打开 → 再点打开）
+### 📱 Android 手机版
 
-> Android 首次安装需允许「安装未知应用」。本软件不在 Google Play 上架，只从本仓库发布，请认准 `github.com/rejre/AShareChart-Releases`，不要下载来路不明的副本。
+- [下载最新 Android 版](https://github.com/rejre/KlineGo-Releases/releases/latest)：进入页面后，点 **Assets** 里的 `.apk` 文件安装。
+- 覆盖安装保留数据；首次安装需允许「安装未知应用」。
+
+### 🍎 Mac 电脑版（Apple Silicon / arm64）
+
+- [直接下载 Mac DMG](https://github.com/rejre/KlineGo-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)（约 125 MB，SHA-256 `49387846bc0872e8a9ba923f8843752d78ae127029b09f60525332046a6a8ab3`）。
+- 双击打开 DMG，把应用拖进「应用程序」。未公证，首次打开：右键点应用 → 打开 → 再点打开。
+- 也可以从 [Mac 版发布页](https://github.com/rejre/KlineGo-Releases/releases/tag/mac-v1.0.0) 下载。
+
+> 本软件不在 Google Play 上架，只从本仓库发布，请认准 `github.com/rejre/KlineGo-Releases`，不要下载来路不明的副本。
 
 ## 反馈与共创
 
 这个软件在真实使用中迭代：你发现的问题，就是下一版的更新。
 
-- 报错、闪退、数据不对：[提交 Issue](https://github.com/rejre/AShareChart-Releases/issues/new/choose)，附截图、股票代码、周期和版本号，定位最快。
+- 报错、闪退、数据不对：[提交 Issue](https://github.com/rejre/KlineGo-Releases/issues/new/choose)，附截图、股票代码、周期和版本号，定位最快。
 - 功能建议：同样走 Issue，写清你想解决什么问题。
 - 也可以在 App 内「设置 → 报告问题和意见」直接发送。
+
+## 数据与隐私
+
+- 本软件只看盘、选股，不下单，不收集你的交易账户。
+- Android 版会发送匿名使用统计（随机设备号、应用版本、平台），不含账号、位置或机型信息。
+- 自选云同步只同步你主动保存的自选内容；行情数据可能延时或中断。
 
 ## 说明
 
