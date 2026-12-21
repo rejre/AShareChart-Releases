@@ -31,7 +31,7 @@
 
 ### 🍎 Mac 电脑版（Apple Silicon / arm64）
 
-- [直接下载 Mac DMG](https://github.com/rejre/KlineGo-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)（约 125 MB，SHA-256 `49387846bc0872e8a9ba923f8843752d78ae127029b09f60525332046a6a8ab3`）。
+- [直接下载 Mac DMG](https://github.com/rejre/KlineGo-Releases/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)（约 125 MB，SHA-256 `81e8fa0c3c82e06674a490aa6630b1e56d7e859ffbcd24cf6f738480b031b053`）。
 - 双击打开 DMG，把应用拖进「应用程序」。未公证，首次打开：右键点应用 → 打开 → 再点打开。
 - 也可以从 [Mac 版发布页](https://github.com/rejre/KlineGo-Releases/releases/tag/mac-v1.0.0) 下载。
 
