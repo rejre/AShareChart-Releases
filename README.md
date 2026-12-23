@@ -2,7 +2,16 @@
 
 **原 AShareChart，现改名 KlineGo。干净、快速、只为看清行情而做的 A 股图表软件。** 自选、K 线、五档盘口、画线、指标、选股，一屏看清；不下单、不荐股、不收集你的交易账户。
 
-## ⬇️ 下载（按你的设备选）
+
+<p align="center">
+  <img src="screenshots/android-qingyu.png" width="260" alt="KlineGo 安卓版盘讯晴雨" />
+  <img src="screenshots/android-watchlist.png" width="260" alt="KlineGo 安卓版自选" />
+  <img src="screenshots/android-wave.png" width="260" alt="KlineGo 安卓版波浪计数" />
+</p>
+
+![KlineGo Mac 版 K 线与五档盘口](screenshots/mac-kline.png)
+
+## ⬇️ 下载（免费下载，按你的设备选）
 
 | 📱 Android 手机版 | 🍎 Mac 电脑版 |
 |---|---|
