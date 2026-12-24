@@ -77,3 +77,14 @@
 - 本仓库只发布安装包与说明，源码不公开。软件为专有软件，见 [LICENSE.md](LICENSE.md)。
 
 如果它帮到了你，点个 Star 就是最好的支持，也能让更多股民发现它。
+
+---
+
+## 纯净软件家族
+
+**纯净、无广告、不偷数据、装上就能用。** 这是同一家族的几款软件：不靠广告赚钱，核心功能不强制注册，下载直达，不玩假按钮、不捆绑安装。
+
+- **OxFlow**（Mac）— 悬浮玻璃下载面板：粘贴链接、选画质、加入队列，视频站与直链文件都能下，可暂停续传。[免费下载](https://github.com/rejre/OxFlow/releases/latest) · [介绍文章](https://cnre.ccwu.cc/notes/2026-12-22-oxflow-mac-downloader/)
+- **Mac Cleaner**（Mac）— 清理工具：应用残留按应用分组、缓存与大文件逐项勾选确认后才删，删除进废纸篓可恢复。[免费下载](https://github.com/rejre/-MacCleaner/releases/latest) · [介绍文章](https://cnre.ccwu.cc/notes/2026-12-23-mac-cleaner/)
+
+每款软件的详细介绍都在官网选物栏目：[风物志 · 选物](https://cnre.ccwu.cc/picks/)。
